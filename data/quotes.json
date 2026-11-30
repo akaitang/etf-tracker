@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-28",
+  "date": "2026-12-01",
   "status": "unverified",
-  "updated_at": "2026-11-28T02:18:37.716175+08:00",
+  "updated_at": "2026-12-01T05:32:38.203464+08:00",
   "symbols": [
     "009816",
     "00982A",
@@ -9,9 +9,9 @@
   ],
   "quotes": {},
   "errors": {
-    "009816": "TWSE does not contain exact date 115/11/28",
-    "00982A": "TWSE does not contain exact date 115/11/28",
-    "00631L": "TWSE does not contain exact date 115/11/28"
+    "009816": "TWSE returned no valid data: 很抱歉，沒有符合條件的資料!",
+    "00982A": "Expecting value: line 1 column 1 (char 0)",
+    "00631L": "TWSE returned no valid data: 很抱歉，沒有符合條件的資料!"
   },
   "note": "僅所有代號皆有指定日期 TWSE 官方資料才視為完整確認。"
 }
