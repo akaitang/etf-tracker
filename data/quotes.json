@@ -1,32 +1,17 @@
 {
-  "date": "2026-12-03",
-  "status": "verified",
-  "updated_at": "2026-12-03T18:25:57.525400+08:00",
+  "date": "2026-12-05",
+  "status": "unverified",
+  "updated_at": "2026-12-05T01:11:38.595436+08:00",
   "symbols": [
     "009816",
     "00982A",
     "00631L"
   ],
-  "quotes": {
-    "009816": {
-      "price": 14.52,
-      "date": "2026-12-03",
-      "source": "TWSE STOCK_DAY",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261203&stockNo=009816"
-    },
-    "00982A": {
-      "price": 18.0,
-      "date": "2026-12-03",
-      "source": "TWSE STOCK_DAY",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261203&stockNo=00982A"
-    },
-    "00631L": {
-      "price": 29.02,
-      "date": "2026-12-03",
-      "source": "TWSE STOCK_DAY",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261203&stockNo=00631L"
-    }
+  "quotes": {},
+  "errors": {
+    "009816": "TWSE does not contain exact date 115/12/05",
+    "00982A": "TWSE does not contain exact date 115/12/05",
+    "00631L": "TWSE does not contain exact date 115/12/05"
   },
-  "errors": {},
   "note": "僅所有代號皆有指定日期 TWSE 官方資料才視為完整確認。"
 }
