@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-05",
+  "date": "2026-12-08",
   "status": "unverified",
-  "updated_at": "2026-12-05T01:11:38.595436+08:00",
+  "updated_at": "2026-12-08T05:59:36.583306+08:00",
   "symbols": [
     "009816",
     "00982A",
@@ -9,9 +9,9 @@
   ],
   "quotes": {},
   "errors": {
-    "009816": "TWSE does not contain exact date 115/12/05",
-    "00982A": "TWSE does not contain exact date 115/12/05",
-    "00631L": "TWSE does not contain exact date 115/12/05"
+    "009816": "TWSE does not contain exact date 115/12/08",
+    "00982A": "TWSE does not contain exact date 115/12/08",
+    "00631L": "TWSE does not contain exact date 115/12/08"
   },
   "note": "僅所有代號皆有指定日期 TWSE 官方資料才視為完整確認。"
 }
