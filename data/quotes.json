@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "status": "verified",
-  "updated_at": "2026-12-17T23:14:40.148498+08:00",
+  "updated_at": "2026-12-18T23:09:28.081274+08:00",
   "symbols": [
     "009816",
     "00982A",
@@ -9,22 +9,22 @@
   ],
   "quotes": {
     "009816": {
-      "price": 13.22,
-      "date": "2026-12-17",
+      "price": 13.2,
+      "date": "2026-12-18",
       "source": "TWSE STOCK_DAY",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261217&stockNo=009816"
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261218&stockNo=009816"
     },
     "00982A": {
-      "price": 16.13,
-      "date": "2026-12-17",
+      "price": 15.84,
+      "date": "2026-12-18",
       "source": "TWSE STOCK_DAY",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261217&stockNo=00982A"
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261218&stockNo=00982A"
     },
     "00631L": {
-      "price": 23.74,
-      "date": "2026-12-17",
+      "price": 23.79,
+      "date": "2026-12-18",
       "source": "TWSE STOCK_DAY",
-      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261217&stockNo=00631L"
+      "url": "https://www.twse.com.tw/rwd/zh/afterTrading/STOCK_DAY?response=json&date=20261218&stockNo=00631L"
     }
   },
   "errors": {},
