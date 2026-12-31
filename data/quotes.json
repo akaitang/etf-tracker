@@ -1,7 +1,7 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "status": "unverified",
-  "updated_at": "2026-12-31T00:19:38.729942+08:00",
+  "updated_at": "2027-01-01T00:34:49.155256+08:00",
   "symbols": [
     "009816",
     "00982A",
@@ -9,9 +9,9 @@
   ],
   "quotes": {},
   "errors": {
-    "009816": "TWSE does not contain exact date 115/12/31",
-    "00982A": "TWSE does not contain exact date 115/12/31",
-    "00631L": "TWSE does not contain exact date 115/12/31"
+    "009816": "TWSE returned no valid data: 很抱歉，沒有符合條件的資料!",
+    "00982A": "HTTP Error 307: Temporary Redirect",
+    "00631L": "TWSE returned no valid data: 很抱歉，沒有符合條件的資料!"
   },
   "note": "僅所有代號皆有指定日期 TWSE 官方資料才視為完整確認。"
 }
